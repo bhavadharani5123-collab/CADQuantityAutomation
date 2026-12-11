@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ApplicationPackage 
+  SchemaVersion="1.0" 
+  AutodeskProduct="AutoCAD" 
+  ProductType="Application" 
+  Name="CAD Quantity Automation" 
+  AppVersion="1.0.0" 
+  Description="Automated quantity takeoff for AutoCAD" 
+  Author="JSE" 
+  ProductCode="{E8B83D4A-32AA-497B-8932-B837E1C7E835}">
+
+  <CompanyDetails Name="JSE" />
+
+  <Components Description="CADQuantityAutomation Commands and Ribbon">
+    <RuntimeRequirements OS="Win64" Platform="AutoCAD*" />
+    <ComponentEntry 
+      AppName="CADQuantityAutomation" 
+      Version="1.0.0" 
+      ModuleName="./Contents/CADQuantityAutomation.dll" 
+      AppDescription="CAD Quantity Automation Tool" 
+      LoadOnAutoCADStartup="True">
+      <Commands GroupName="JSE_QTY">
+        <Command Local="QTYBOX" Global="QTYBOX" />
+        <Command Local="QTYRIBBON" Global="QTYRIBBON" />
+        <Command Local="QTYDEBUG" Global="QTYDEBUG" />
+      </Commands>
+    </ComponentEntry>
+  </Components>
+
+</ApplicationPackage>
